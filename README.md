@@ -10,7 +10,7 @@ Passo 1: Verificar se o seu LG K10 está Conectado
 
 Desconecte o emulador, plugue o seu LG K10 no cabo USB (com a Depuração USB ativa) e rode no seu PowerShell:
 
-\..\adb.exe devices
+.\adb.exe devices
 
 Garante que o ID LGM2508DYPPJR4E6IJ apareça listado como device.
 
